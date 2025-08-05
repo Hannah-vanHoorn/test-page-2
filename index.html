@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <title>My test page</title>
+    
+    <meta name="author" content="Hannah van Hoorn">
+    <meta name="description" content="My 2nd web page">
+    
+    <link rel="icon" href="media/favicon.ico" type="image/x-icon">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="button.js" defer></script>
+    
+  </head>
+  <body>
+    <h1>Beautiful title</h1>
+    <p>This is my page</p>
+    
+    <!-- setting temporary different language, using span -->
+    <p>Japanese example: <span lang="ja">ご飯が熱い。</span>.</p>
+    
+    <hr>
+    
+    <!-- emphasis, strong importance, mark/highlight -->
+    <p>This liquid is <mark><strong>highly toxic</strong></mark> — if you drink it, <strong>you may <em>die</em></strong>.</p>
+  
+    <!-- italics, bolc, underline -->
+    <p>The Ruby-throated Hummingbird (<i>Archilochus colubris</i>) is the most common hummingbird in Eastern North America. </p>
+    <p>The menu was a sea of exotic words like <i lang="uk-latn">vatrushka</i>, <i lang="id">nasi goreng</i> and <i lang="fr">soupe à l'oignon</i>.</p>
+    <p>Someday I'll learn how to <u class="spelling-error">spel</u> better.</p>
+
+    <hr>
+    
+    <!-- unordered list -->
+    <ul> 
+      <li>milk</li>
+      <li>eggs</li>
+      <li>bread</li>
+    </ul>
+    
+    <!-- ordered list -->
+    <ol>
+      <li>Step 1</li>
+      <li>Step 2</li>
+      <li>Step 3</li>
+    </ol>
+    
+    <!-- nesting lists -->
+    <ol>
+      <li>Step 1</li>
+      <li>Step 2
+        <ol>
+          <li>Step 2a</li>
+          <li>Step 2b</li>
+        </ol>
+      </li>
+      <li>Step 3</li>
+    </ol>
+    
+    <!-- description list -->
+    <dl>
+      <dt>soliloquy</dt>
+      <dd>
+        In drama, where a character speaks to themselves, representing their inner thoughts or feelings and in the process relaying them to the audience (but not to other characters.)
+      </dd>
+      <dt>monologue</dt>
+      <dd>
+        In drama, where a character speaks their thoughts out loud to share them with the audience and any other characters present.
+      </dd>
+      <dt>aside</dt>
+      <dd>
+        In drama, where a character shares a comment only with the audience for humorous or dramatic effect. This is usually a feeling, thought, or piece of additional background information.
+      <dd>
+        In writing, a section of content that is related to the current topic, but doesn't fit directly into the main flow of content so is presented nearby(often in a box off to the side.)
+      </dd>
+    </dl>
+    
+    <hr>
+    
+    <!-- how to do quotations -->
+    <p>
+    According to the <a href="/en-US/docs/Web/HTML/Reference/Elements/blockquote"> <cite>MDN blockquote page</cite></a>:
+    </p>
+
+    <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/blockquote">
+      <p> 
+        The <strong>HTML <code>&lt;blockquote&gt;</code> Element</strong> (or <em>HTML Block Quotation Element</em>) indicates that the enclosed text is
+        an extended quotation.
+      </p>
+    </blockquote>
+
+    <p>
+      The quote element — <code>&lt;q&gt;</code> — is <q cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q"> intended for short quotations that don't require paragraph breaks. </q> — <a href="/en-US/docs/Web/HTML/Reference/Elements/q"><cite>MDN q page</cite></a>.
+    </p>
+    
+    <hr>
+    
+    <time datetime="2016-01-20">20 January 2016</time>
+    
+    <hr>
+    
+    <a href="https://developer.mozilla.org/en-US/" title="an example image link">
+    <img width="200" src="media/flower.svg" alt="My flower">
+    </a>
+    
+    <hr>
+    <a href="mailto:marleen.vhoorn@gmail.com">Send an email</a>
+    <hr>
+    
+    <figure>
+      <img src="https://raw.githubusercontent.com/mdn/learning-area/master/html/multimedia-and-embedding/images-in-html/dinosaur_small.jpg" alt="A dino!!" width="200" height="171" title="A pretty dino!">
+      <figcaption>
+        Testing how to make a "figure" element using a dino image
+      </figcaption>
+    </figure>
+
+    <hr>
+    <p>Below is a simple video example</p>
+    <video src="media/rabbit320.webm" controls>
+       <!-- linking a .vtt file to add subtitles -->
+      <track kind="subtitles" src="subtitles_es.vtt" srclang="es" default>
+      <p>Your browser doesn't support HTML5 video. Here is a <a href="media/rabbit320.webm">link to the video</a> instead.</p> 
+    </video>
+    
+    <p>Below is a simple video example with multiple file formats</p>
+    <video poster="media/flower.svg" height="200" width="200" controls>
+      <source src="rabbit320.mp4" type="video/mp4">
+      <source src="rabbit320.webm" type="video/webm">
+      <!-- linking a .vtt file to add subtitles -->
+      <track kind="subtitles" src="media/subtitles_es.vtt" srclang="es" label="Spanish">
+      <track kind="subtitles" src="media/subtitles_en.vtt" srclang="en" label="English">
+      <p>Your browser doesn't support this video. Here is a <a href="rabbit320.mp4">link to the video</a> instead.</p>
+    </video>
+    
+    <hr>
+    
+    <audio controls>
+      <source src="media/viper.mp3" type="audio/mp3">
+      <source src="media/viper.ogg" type="audio/ogg">
+      <p> Your browser doesn't support this audio file. Here is a <a href="viper.mp3">link to the audio</a> instead.</p>
+    </audio>
+
+    <hr>
+    
+     <h1>Table template</h1>
+    
+    <table>
+      <tr>
+        <td>Hi, I'm your first cell.</td>
+        <td>I'm your second cell.</td>
+        <td>I'm your third cell.</td>
+        <td>I'm your fourth cell.</td>
+      </tr>
+      <tr>
+        <td>I'm your first cell.</td>
+        <td>I'm your second cell.</td>
+        <td>I'm your third cell.</td>
+        <td>I'm your fourth cell.</td>
+      </tr>
+    </table>
+    
+    <table>
+      <tr>
+        <td>&nbsp;</td>
+        <th>Knocky</th>
+        <th>Flor</th>
+        <th>Ella</th>
+        <th>Juan</th>
+      </tr>
+      <tr>
+        <th>Breed</th>
+        <td>Jack Russell</td>
+        <td>Poodle</td>
+        <td>Streetdog</td>
+        <td>Cocker Spaniel</td>
+      </tr>
+      <tr>
+        <th>Age</th>
+        <td>16</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <th>Owner</th>
+        <td>Mother-in-law</td>
+        <td>Me</td>
+        <td>Me</td>
+        <td>Sister-in-law</td>
+      </tr>
+      <tr>
+        <th>Eating Habits</th>
+        <td>Eats everyone's leftovers</td>
+        <td>Nibbles at food</td>
+        <td>Hearty eater</td>
+        <td>Will eat till he explodes</td>
+      </tr>
+    </table>
+
+    <table>
+      <tr>
+        <th colspan="2">Animals</th>
+      </tr>
+      <tr>
+        <th colspan="2">Hippopotamus</th>
+      </tr>
+      <tr>
+        <th rowspan="2">Horse</th>
+        <td>Mare</td>
+      </tr>
+      <tr>
+        <td>Stallion</td>
+      </tr>
+      <tr>
+        <th colspan="2">Crocodile</th>
+      </tr>
+      <tr>
+        <th rowspan="2">Chicken</th>
+        <td>Hen</td>
+      </tr>
+      <tr>
+        <td>Rooster</td>
+      </tr>
+    </table>
+
+    <hr>
+    
+    <h1>My spending record</h1>
+      <table>
+        <caption>How I chose to spend my money</caption>
+        <thead>
+          <tr>
+            <th scope="col">Purchase</th>
+            <th scope="col">Location</th>
+            <th scope="col">Date</th>
+            <th scope="col">Evaluation</th>
+            <th scope="col">Cost (€)</th>
+          </tr>
+          <tr>
+            <td colspan="4">SUM</td>
+            <td>118</td>
+          </tr>
+        </thead>
+        <tbody>  
+          <tr>
+            <td>Haircut</td>
+            <td>Hairdresser</td>
+            <td>12/09</td>
+            <td>Great idea</td>
+            <td>30</td>
+          </tr>
+          <tr>
+            <td>Lasagna</td>
+            <td>Restaurant</td>
+            <td>12/09</td>
+            <td>Regrets</td>
+            <td>18</td>
+          </tr>
+          <tr>
+            <td>Shoes</td>
+            <td>Shoeshop</td>
+            <td>13/09</td>
+            <td>Big regrets</td>
+            <td>65</td>
+          </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Toothpaste</td>
+              <td>Supermarket</td>
+              <td>13/09</td>
+              <td>Good</td>
+              <td>5</td>
+            </tr>
+          </tfoot>
+         
+    </table>
+    
+    <!-- scope="rowgroup"/"colgroup" examples -->
+    <table>
+    <thead>
+      <tr>
+        <th colspan="3" scope="colgroup">Clothes</th>
+      </tr>
+      <tr>
+        <th scope="col">Trousers</th>
+        <th scope="col">Skirts</th>
+        <th scope="col">Dresses</th>
+      </tr>
+    </thead>
+    </table>
+    
+    <table>
+      <tr>
+        <th rowspan="2" scope="rowgroup">The Netherlands</th>
+        <th scope="row">Amsterdam</th>
+        <td>89</td>
+        <td>34</td>
+        <td>69</td>
+      </tr>
+      <tr>
+        <th scope="row">Utrecht</th>
+        <td>80</td>
+        <td>12</td>
+        <td>43</td>
+      </tr>
+    </table>
+    
+    <!-- using header and id attributes -->
+    <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th></th>
+        <th id="clothes" colspan="3">Clothes</th>
+      </tr>
+      <tr>
+        <th></th>
+        <th></th>
+        <th id="trousers" headers="clothes">Trousers</th>
+        <th id="skirts" headers="clothes">Skirts</th>
+        <th id="dresses" headers="clothes">Dresses</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th id="belgium" rowspan="2">Belgium</th>
+        <th id="antwerp" headers="belgium">Antwerp</th>
+        <td headers="belgium antwerp clothes trousers">56</td>
+        <td headers="belgium antwerp clothes skirts">22</td>
+        <td headers="belgium antwerp clothes dresses">43</td>
+      </tr>
+      <tr>
+        <th id="ghent" headers="belgium">Ghent</th>
+        <td headers="belgium ghent clothes trousers">41</td>
+        <td headers="belgium ghent clothes skirts">17</td>
+        <td headers="belgium ghent clothes dresses">35</td>
+      </tr>
+    </tbody>
+    </table>
+    
+    <hr>
+    
+    <button>Press me</button>
+    
+    <hr>
+    
+    <form action="./submit_page" method="get">
+      <h2>Subscribe to our newsletter</h2>
+      <p>
+        <label for="name">Name (required):</label>
+        <input type="text" name="name" id="name" required value="bob" />
+      </p>
+      <p>
+        <label for="email">Email (required):</label>
+        <input type="email" name="email" id="email" required />
+      </p>
+      <p>
+        <button>Sign me up!</button>
+      </p>
+    </form>
+    
+    <hr>
+    
+    <form action="./payment_page" method="get">
+      <h2>Register for the meetup</h2>
+      <fieldset>
+        <legend>Choose hotel room type:</legend>
+        <div>
+          <input
+            type="radio"
+            id="hotelChoice1"
+            name="hotel"
+            value="economy"
+            checked />
+          <label for="hotelChoice1">Economy (+$0)</label>
+
+          <input type="radio" id="hotelChoice2" name="hotel" value="superior" />
+          <label for="hotelChoice2">Superior (+$50)</label>
+
+          <input
+            type="radio"
+            id="hotelChoice3"
+            name="hotel"
+            value="penthouse"
+            disabled />
+          <label for="hotelChoice3">Penthouse (+$150)</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Choose classes to attend:</legend>
+        <div>
+          <input type="checkbox" id="yoga" name="yoga" />
+          <label for="yoga">Yoga (+$10)</label>
+
+          <input type="checkbox" id="coffee" name="coffee" />
+          <label for="coffee">Coffee roasting (+$20)</label>
+
+          <input type="checkbox" id="balloon" name="balloon" />
+          <label for="balloon">Balloon animal art (+$5)</label>
+        </div>
+      </fieldset>
+      <p>
+        <label for="transport">How are you getting here:</label>
+        <select name="transport" id="transport">
+          <option value="">--Please choose an option--</option>
+          <option value="plane">Plane</option>
+          <option value="bike">Bike</option>
+          <option value="walk">Walk</option>
+          <option value="bus">Bus</option>
+          <option value="train">Train</option>
+          <option value="jetPack">Jet pack</option>
+        </select>
+      </p>
+      <p>
+        <label for="comments">Any other comments:</label>
+        <textarea id="comments" name="comments" rows="5" cols="33"></textarea>
+      </p>
+      <p>
+        <button>Continue to payment</button>
+      </p>
+    </form>
+
+  </body>
+</html>
